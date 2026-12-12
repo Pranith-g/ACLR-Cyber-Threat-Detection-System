@@ -46,6 +46,10 @@ ACLR-Cyber-Threat-Detection-System
 ├── utils/
 ├── app.py
 ├── dashboard.py
+├── train_exe_model.py
+├── train_multiformat_file_model.py
+├── validate_multiformat_detector.py
+├── generate_large_sample_test_files.py
 ├── requirements.txt
 └── README.md
 ```
@@ -88,6 +92,17 @@ This project uses datasets for:
 - URL Detection
 - IP Threat Detection
 - File Threat Detection
+
+---
+
+## Training and Validation
+
+```bash
+python train_exe_model.py                  # train the executable (PE) classifier
+python train_multiformat_file_model.py     # train the multi-format file classifier
+python generate_large_sample_test_files.py # write safe/suspicious samples to sample_test_files/
+python validate_multiformat_detector.py    # run the file detector against built-in test cases
+```
 
 ---
 
