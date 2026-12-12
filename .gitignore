@@ -22,4 +22,9 @@ Thumbs.db
 
 # Logs
 *.log
-logs/ 
+logs/
+
+# Secrets and generated test files
+.env
+.streamlit/secrets.toml
+sample_test_files/
